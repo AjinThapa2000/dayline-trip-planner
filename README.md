@@ -1,5 +1,7 @@
 # Dayline trip planner
 
+**Live app: https://ajinthapa2000.github.io/dayline-trip-planner/**
+
 Plan a city trip day by day: what to see, how to get there, and what it costs.
 
 - Builds the itinerary from your arrival and departure times, hotel, opening hours, daylight and walking distance.
@@ -27,7 +29,7 @@ node serve.mjs
 npm test
 ```
 
-## Publish on GitHub Pages
+## Publish your own copy on GitHub Pages
 
 Push to GitHub, then choose **Settings > Pages > Deploy from a branch > main / (root)**.
 
