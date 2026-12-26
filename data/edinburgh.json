@@ -1,0 +1,1649 @@
+{
+ "id": "edinburgh",
+ "name": "Edinburgh",
+ "country": "Scotland",
+ "lat": 55.9533,
+ "lng": -3.1883,
+ "tz": "Europe/London",
+ "currency": "GBP",
+ "checked": "2026-12-26",
+ "hubs": [
+  {
+   "name": "Edinburgh Waverley station",
+   "lat": 55.9521,
+   "lng": -3.1893,
+   "buffer": 25
+  },
+  {
+   "name": "Haymarket station",
+   "lat": 55.9453,
+   "lng": -3.2187,
+   "buffer": 20
+  },
+  {
+   "name": "Edinburgh Airport",
+   "lat": 55.94764,
+   "lng": -3.36044,
+   "buffer": 120
+  }
+ ],
+ "transit": {
+  "busFare": 2.4,
+  "dayCap": 5.7,
+  "note": "Tap the same contactless card or phone each time and bus and city-zone tram fares stop at £5.70 a day. On trams, tap on and off at the platform.",
+  "source": "https://edinburghtrams.com/tickets/ticket-options",
+  "lines": [
+   {
+    "name": "Edinburgh Trams",
+    "mode": "tram",
+    "wait": 5,
+    "fare": 2.4,
+    "stops": [
+     {
+      "name": "Edinburgh Airport",
+      "lat": 55.94764,
+      "lng": -3.36044,
+      "at": 0,
+      "fare": 7.9
+     },
+     {
+      "name": "Ingliston Park & Ride",
+      "lat": 55.94008,
+      "lng": -3.35401,
+      "at": 3
+     },
+     {
+      "name": "Gogarburn",
+      "lat": 55.93801,
+      "lng": -3.3323,
+      "at": 6
+     },
+     {
+      "name": "Edinburgh Gateway",
+      "lat": 55.94045,
+      "lng": -3.32175,
+      "at": 8
+     },
+     {
+      "name": "Gyle Centre",
+      "lat": 55.93807,
+      "lng": -3.31838,
+      "at": 10
+     },
+     {
+      "name": "Edinburgh Park Central",
+      "lat": 55.93134,
+      "lng": -3.31453,
+      "at": 12
+     },
+     {
+      "name": "Edinburgh Park Station",
+      "lat": 55.92732,
+      "lng": -3.307,
+      "at": 14
+     },
+     {
+      "name": "Bankhead",
+      "lat": 55.92884,
+      "lng": -3.29378,
+      "at": 16
+     },
+     {
+      "name": "Saughton",
+      "lat": 55.93231,
+      "lng": -3.2756,
+      "at": 18
+     },
+     {
+      "name": "Balgreen",
+      "lat": 55.93813,
+      "lng": -3.25222,
+      "at": 21
+     },
+     {
+      "name": "Murrayfield Stadium",
+      "lat": 55.94205,
+      "lng": -3.23729,
+      "at": 24
+     },
+     {
+      "name": "Haymarket",
+      "lat": 55.94578,
+      "lng": -3.21962,
+      "at": 27
+     },
+     {
+      "name": "West End",
+      "lat": 55.94863,
+      "lng": -3.21165,
+      "at": 30
+     },
+     {
+      "name": "Princes Street",
+      "lat": 55.9518,
+      "lng": -3.19782,
+      "at": 33
+     },
+     {
+      "name": "St Andrew Square",
+      "lat": 55.95453,
+      "lng": -3.19231,
+      "at": 36
+     },
+     {
+      "name": "Picardy Place",
+      "lat": 55.95678,
+      "lng": -3.18678,
+      "at": 39
+     },
+     {
+      "name": "McDonald Road",
+      "lat": 55.96072,
+      "lng": -3.18151,
+      "at": 41
+     },
+     {
+      "name": "Balfour Street",
+      "lat": 55.96538,
+      "lng": -3.17624,
+      "at": 43
+     },
+     {
+      "name": "Foot of the Walk",
+      "lat": 55.97088,
+      "lng": -3.17099,
+      "at": 45
+     },
+     {
+      "name": "The Shore",
+      "lat": 55.97498,
+      "lng": -3.1669,
+      "at": 48
+     },
+     {
+      "name": "Port of Leith",
+      "lat": 55.97808,
+      "lng": -3.16627,
+      "at": 50
+     },
+     {
+      "name": "Ocean Terminal",
+      "lat": 55.9802,
+      "lng": -3.17769,
+      "at": 52
+     },
+     {
+      "name": "Newhaven",
+      "lat": 55.97994,
+      "lng": -3.18866,
+      "at": 55
+     }
+    ]
+   }
+  ],
+  "closures": [
+   {
+    "from": "2026-12-30T18:00",
+    "to": "2027-01-01T11:00",
+    "stops": [
+     "Princes Street",
+     "St Andrew Square"
+    ]
+   }
+  ],
+  "busNotes": {
+   "2026-12-31": "Buses are diverted around Princes Street today, so check the stop in the Bus & Tram app.",
+   "2027-01-01": "Buses run a special timetable today, so check times first."
+  }
+ },
+ "alerts": [
+  {
+   "date": "2026-12-30",
+   "text": "From 6pm trams skip Princes Street and St Andrew Square. They run in two parts: Airport to West End, and Picardy Place to Newhaven.",
+   "url": "https://edinburghtrams.com/news/plan-your-travel-hogmanay-edinburgh-trams-and-lothian-buses"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Princes Street is closed and buses are diverted all day. Book dinner ahead: many central restaurants use early sittings.",
+   "url": "https://edinburghtrams.com/news/plan-your-travel-hogmanay-edinburgh-trams-and-lothian-buses"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Princes Street and its tram stops reopen during the morning, so check before you set off. No ScotRail trains run today.",
+   "url": "https://www.discoveredinburgh.com/guides/whats-open-in-edinburgh-christmas-new-year"
+  },
+  {
+   "date": "2027-01-02",
+   "text": "Bank holiday in Scotland. Buses run a holiday timetable and some independent cafes stay closed.",
+   "url": "https://www.discoveredinburgh.com/guides/whats-open-in-edinburgh-christmas-new-year"
+  }
+ ],
+ "events": [
+  {
+   "id": "street-party",
+   "name": "Hogmanay Street Party",
+   "date": "2026-12-31",
+   "start": "20:00",
+   "arrive": "20:00",
+   "end": "00:50",
+   "cost": 39,
+   "lat": 55.9499,
+   "lng": -3.2075,
+   "area": "West Gate, Princes Street West End",
+   "tip": "Enter by the gate printed on your ticket; this plan uses West Gate. Last entry is 11pm and you cannot leave and come back. No umbrellas, glass or bags bigger than A3. Midnight fireworks go off over the castle.",
+   "url": "https://edwinterfest.com/hogmanay/street-party-information",
+   "photoQuery": "Edinburgh Hogmanay fireworks",
+   "shoot": {
+    "photo": [
+     "Pick a spot with a clear castle view before midnight.",
+     "For fireworks, tap to focus on the castle, lower the brightness slightly and shoot in bursts."
+    ],
+    "video": [
+     "Film in landscape, lock focus and exposure, and do not zoom.",
+     "Record the countdown and crowd first, then hold a wide shot for the fireworks. Then put the phone away and enjoy it.",
+     "Bring a power bank: cold drains phones quickly. Drones must not be flown over the crowd."
+    ]
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "castle",
+   "name": "Edinburgh Castle",
+   "area": "Old Town",
+   "lat": 55.94861,
+   "lng": -3.1979,
+   "dur": 120,
+   "cost": 23.5,
+   "priority": 5,
+   "hours": [
+    "09:30",
+    "16:00",
+    "17:00"
+   ],
+   "tip": "Book online: it often sells out and costs more at the gate. The One o'Clock Gun fires at 1pm, except on Sundays.",
+   "url": "https://www.edinburghcastle.scot/plan-your-visit/opening-times/",
+   "dates": {
+    "2026-12-25": null,
+    "2026-12-26": null,
+    "2027-01-01": [
+     "11:00",
+     "16:00",
+     "17:00"
+    ]
+   },
+   "early": true,
+   "photoQuery": "\"Edinburgh Castle\"",
+   "shoot": {
+    "photo": [
+     "From the Esplanade, centre the gatehouse for a strong entrance shot.",
+     "Inside, frame the city through the battery walls. For the classic castle on its rock, shoot from Princes Street Gardens or the Vennel steps."
+    ],
+    "video": [
+     "Film the walk through the gate in one steady take.",
+     "For the One o'Clock Gun, start recording by 12:59 and lock your focus. Photos are not allowed at the Crown Jewels."
+    ]
+   }
+  },
+  {
+   "id": "nms",
+   "name": "National Museum of Scotland",
+   "area": "Old Town",
+   "lat": 55.94694,
+   "lng": -3.19,
+   "dur": 110,
+   "cost": 0,
+   "priority": 5,
+   "hours": [
+    "10:00",
+    "16:15",
+    "17:00"
+   ],
+   "tip": "Free. See Dolly the sheep and the Grand Gallery. Lockers are in the entrance hall.",
+   "url": "https://www.nms.ac.uk/national-museum-of-scotland/plan-your-visit",
+   "dates": {
+    "2026-12-25": null,
+    "2026-12-26": [
+     "12:00",
+     "16:15",
+     "17:00"
+    ],
+    "2027-01-01": [
+     "12:00",
+     "16:15",
+     "17:00"
+    ]
+   },
+   "photoQuery": "intitle:\"National Museum of Scotland\"",
+   "shoot": {
+    "photo": [
+     "Go to an upper balcony and shoot the Grand Gallery along its length.",
+     "Look up from the centre of the floor for the roof ironwork."
+    ],
+    "video": [
+     "Tilt slowly from the floor up to the glass roof.",
+     "If the roof terrace is open, film a slow pan towards the castle."
+    ]
+   }
+  },
+  {
+   "id": "royal-mile",
+   "name": "Royal Mile and the closes",
+   "area": "Old Town",
+   "lat": 55.9499,
+   "lng": -3.1907,
+   "dur": 60,
+   "cost": 0,
+   "priority": 4,
+   "hours": [
+    "09:00",
+    "21:00",
+    "22:30"
+   ],
+   "tip": "Walk downhill from Castlehill and look into Advocate's Close and Dunbar's Close.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Royal+Mile+Edinburgh",
+   "photoQuery": "intitle:\"Royal Mile\" Edinburgh",
+   "shoot": {
+    "photo": [
+     "Shoot down a narrow close such as Advocate's Close, using the walls as a dark frame.",
+     "Wet cobbles reflect the street lamps, so crouch low after rain."
+    ],
+    "video": [
+     "Walk out of a dark close into the open street for a natural reveal.",
+     "Record street sound and pipers to use under other clips."
+    ]
+   }
+  },
+  {
+   "id": "national",
+   "name": "National Gallery (The Mound)",
+   "area": "City centre",
+   "lat": 55.95083,
+   "lng": -3.19556,
+   "dur": 70,
+   "cost": 0,
+   "priority": 4,
+   "hours": [
+    "10:00",
+    "16:15",
+    "17:00"
+   ],
+   "tip": "Free. The Turner watercolours are shown only in January, starting on New Year's Day.",
+   "url": "https://www.nationalgalleries.org/visit/scottish-national-gallery",
+   "dates": {
+    "2026-12-25": null,
+    "2026-12-26": null,
+    "2027-01-01": [
+     "12:00",
+     "16:15",
+     "17:00"
+    ]
+   },
+   "check": "New Year's Day hours come from a city guide, so confirm them with the gallery.",
+   "checkOn": "2027-01-01",
+   "photoQuery": "\"Scottish National Gallery\" OR \"National Gallery of Scotland\"",
+   "shoot": {
+    "photo": [
+     "Use the columns outside as a frame for the castle.",
+     "Inside, check the sign for each room before taking photos."
+    ],
+    "video": [
+     "Slide slowly past the columns so the castle appears between them."
+    ]
+   }
+  },
+  {
+   "id": "dean-village",
+   "name": "Dean Village and Water of Leith",
+   "area": "West End",
+   "lat": 55.952,
+   "lng": -3.218,
+   "dur": 45,
+   "cost": 0,
+   "priority": 4,
+   "hours": [
+    "08:00",
+    "20:00",
+    "21:00"
+   ],
+   "tip": "Quiet old mill village by the river. People live here, so keep noise down.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Dean+Village+Edinburgh",
+   "daylight": true,
+   "photoQuery": "\"Dean Village\"",
+   "shoot": {
+    "photo": [
+     "From the small bridge, frame Well Court with the river leading in.",
+     "Use a slower shutter or Live Photo long exposure to smooth the water."
+    ],
+    "video": [
+     "Start on the water, then tilt up to the buildings.",
+     "Keep voices down and do not film into homes."
+    ]
+   }
+  },
+  {
+   "id": "calton-hill",
+   "name": "Calton Hill viewpoint",
+   "area": "East End",
+   "lat": 55.95528,
+   "lng": -3.18222,
+   "dur": 45,
+   "cost": 0,
+   "priority": 4,
+   "hours": [
+    "08:00",
+    "20:00",
+    "22:00"
+   ],
+   "tip": "Best city view for a short climb, ideally just before sunset.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Calton+Hill+Edinburgh",
+   "daylight": true,
+   "photoQuery": "intitle:\"Calton Hill\"",
+   "shoot": {
+    "photo": [
+     "Put the Dugald Stewart Monument on one side with the city and castle behind.",
+     "Shoot people as silhouettes when the sun is low."
+    ],
+    "video": [
+     "Set up a sunset time-lapse with the phone weighted down against wind.",
+     "Walk around the monument while keeping it centred."
+    ]
+   }
+  },
+  {
+   "id": "grassmarket",
+   "name": "Victoria Street and Grassmarket",
+   "area": "Old Town",
+   "lat": 55.9478,
+   "lng": -3.195,
+   "dur": 45,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "09:00",
+    "21:30",
+    "23:00"
+   ],
+   "tip": "Colourful curved street of small shops, with pubs in the square below.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Victoria+Street+Edinburgh",
+   "photoQuery": "\"Victoria Street\" Edinburgh",
+   "shoot": {
+    "photo": [
+     "Stand near the bottom of the curve to stack the coloured shopfronts.",
+     "Use the upper terrace for a high view of the bend."
+    ],
+    "video": [
+     "Walk down the curve at a steady pace so new shops keep appearing."
+    ]
+   }
+  },
+  {
+   "id": "xmas-market",
+   "name": "Christmas Market",
+   "area": "Princes Street Gardens",
+   "lat": 55.9521,
+   "lng": -3.1945,
+   "dur": 60,
+   "cost": 0,
+   "priority": 4,
+   "hours": [
+    "10:00",
+    "21:00",
+    "22:00"
+   ],
+   "tip": "Free to enter. Food and rides cost extra.",
+   "url": "https://www.discoveredinburgh.com/guides/whats-open-in-edinburgh-christmas-new-year",
+   "onlyDates": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "dates": {
+    "2026-12-31": [
+     "10:00",
+     "16:15",
+     "17:00"
+    ],
+    "2027-01-01": [
+     "12:00",
+     "19:15",
+     "20:00"
+    ]
+   },
+   "check": "Hours come from a city guide.",
+   "photoQuery": "Edinburgh \"Christmas Market\"",
+   "shoot": {
+    "photo": [
+     "Get close to one lit stall and let the lights behind blur.",
+     "Include the Scott Monument to show where you are."
+    ],
+    "video": [
+     "Film the big wheel or carousel from a fixed spot and speed it up later.",
+     "Get close-ups of steam, hands and food."
+    ]
+   }
+  },
+  {
+   "id": "first-footin",
+   "name": "First Footin' free live music",
+   "area": "Old Town venues",
+   "lat": 55.948,
+   "lng": -3.187,
+   "dur": 90,
+   "cost": 0,
+   "priority": 4,
+   "hours": [
+    "14:00",
+    "19:00",
+    "21:00"
+   ],
+   "tip": "Free music trail around the city on New Year's Day. No ticket needed.",
+   "url": "https://edwinterfest.com/hogmanay/whats-on",
+   "onlyDates": [
+    "2027-01-01"
+   ],
+   "check": "Venues and times vary. Choose one from the official programme first.",
+   "photoQuery": "intitle:\"Sandy Bell's\" OR intitle:\"Sandy Bells\"",
+   "shoot": {
+    "photo": [
+     "Shoot from the side of the stage and include some of the crowd.",
+     "Turn the flash off."
+    ],
+    "video": [
+     "Record one full chorus from one spot, then film short cutaways for the edit."
+    ]
+   }
+  },
+  {
+   "id": "mary-king",
+   "name": "The Real Mary King's Close",
+   "area": "Old Town",
+   "lat": 55.95028,
+   "lng": -3.19028,
+   "dur": 75,
+   "cost": 25,
+   "priority": 4,
+   "hours": [
+    "10:00",
+    "17:00",
+    "18:30"
+   ],
+   "tip": "Guided tour of buried streets under the Royal Mile. No children under 5.",
+   "url": "https://www.realmarykingsclose.com/plan-your-visit/opening-times/",
+   "dates": {
+    "2026-12-25": null,
+    "2026-12-30": [
+     "09:30",
+     "21:00",
+     "22:30"
+    ],
+    "2026-12-31": [
+     "09:30",
+     "18:00",
+     "19:30"
+    ]
+   },
+   "check": "Check the booking calendar for 1 January.",
+   "photoQuery": "\"Mary King's Close\"",
+   "shoot": {
+    "photo": [
+     "Photos are usually not allowed on the tour, so ask your guide first.",
+     "Photograph the entrance sign and nearby closes instead."
+    ],
+    "video": [
+     "Film the outside close entrance and record your reaction after the tour."
+    ]
+   }
+  },
+  {
+   "id": "britannia",
+   "name": "Royal Yacht Britannia",
+   "area": "Leith",
+   "lat": 55.98216,
+   "lng": -3.17729,
+   "dur": 120,
+   "cost": null,
+   "priority": 3,
+   "hours": [
+    "10:00",
+    "15:00",
+    "16:30"
+   ],
+   "tip": "The late Queen's royal yacht. The tram stops outside at Ocean Terminal.",
+   "url": "https://www.royalyachtbritannia.co.uk/visit/",
+   "paid": true,
+   "dates": {
+    "2026-12-25": null,
+    "2027-01-01": null
+   },
+   "photoQuery": "\"Royal Yacht Britannia\" OR \"HMY Britannia\"",
+   "shoot": {
+    "photo": [
+     "Shoot along the deck so the rails lead to the bow.",
+     "The bridge and engine room suit close, detailed shots."
+    ],
+    "video": [
+     "Move from deck to cabin in one clip to show the change of space."
+    ]
+   }
+  },
+  {
+   "id": "camera-obscura",
+   "name": "Camera Obscura and World of Illusions",
+   "area": "Old Town",
+   "lat": 55.949,
+   "lng": -3.1956,
+   "dur": 110,
+   "cost": null,
+   "priority": 3,
+   "hours": [
+    "10:00",
+    "17:00",
+    "19:00"
+   ],
+   "tip": "Hands-on illusions and a rooftop view. Blue Light Card gives 10% off the cardholder's ticket.",
+   "url": "https://www.camera-obscura.co.uk/opening-hours/",
+   "paid": true,
+   "check": "Hours change daily over New Year, so check before you go.",
+   "photoQuery": "\"Camera Obscura\" Edinburgh",
+   "shoot": {
+    "photo": [
+     "The rooftop gives a direct castle view, so go up first.",
+     "In the mirror maze, focus on one reflection."
+    ],
+    "video": [
+     "The vortex tunnel and light rooms work best in one steady walking shot."
+    ]
+   }
+  },
+  {
+   "id": "botanics",
+   "name": "Royal Botanic Garden",
+   "area": "Inverleith",
+   "lat": 55.965,
+   "lng": -3.21,
+   "dur": 80,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "10:00",
+    "14:30",
+    "16:00"
+   ],
+   "tip": "The gardens are free.",
+   "url": "https://www.rbge.org.uk/visit/royal-botanic-garden-edinburgh/",
+   "daylight": true,
+   "dates": {
+    "2026-12-25": null,
+    "2026-12-30": [
+     "10:00",
+     "14:00",
+     "15:30"
+    ],
+    "2026-12-31": [
+     "10:00",
+     "14:00",
+     "15:30"
+    ],
+    "2027-01-01": null
+   },
+   "photoQuery": "\"Royal Botanic Garden Edinburgh\"",
+   "shoot": {
+    "photo": [
+     "Look for frost, bare branches and close plant detail.",
+     "Find the skyline view near Inverleith House."
+    ],
+    "video": [
+     "Film slow close-ups of leaves with the sun behind them."
+    ]
+   }
+  },
+  {
+   "id": "greyfriars",
+   "name": "Greyfriars Kirkyard",
+   "area": "Old Town",
+   "lat": 55.94667,
+   "lng": -3.19222,
+   "dur": 30,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "09:00",
+    "18:00",
+    "20:00"
+   ],
+   "tip": "Historic graveyard, known for Greyfriars Bobby.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Greyfriars+Kirkyard",
+   "daylight": true,
+   "photoQuery": "\"Greyfriars Kirkyard\" OR \"Greyfriars Bobby\"",
+   "shoot": {
+    "photo": [
+     "Use an old gate or arch as a frame.",
+     "Go low beside a headstone for depth, without touching or leaning on it."
+    ],
+    "video": [
+     "Use slow, quiet clips and natural sound here."
+    ]
+   }
+  },
+  {
+   "id": "stockbridge",
+   "name": "Circus Lane and Stockbridge",
+   "area": "Stockbridge",
+   "lat": 55.958,
+   "lng": -3.2065,
+   "dur": 45,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "09:00",
+    "18:00",
+    "20:00"
+   ],
+   "tip": "Pretty mews lane beside a neighbourhood of small shops and cafes.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Circus+Lane+Edinburgh",
+   "daylight": true,
+   "photoQuery": "\"Circus Lane\" Edinburgh",
+   "shoot": {
+    "photo": [
+     "Shoot along the curve of Circus Lane with St Stephen's Church tower at the end.",
+     "Go early, because people live here."
+    ],
+    "video": [
+     "Walk slowly along the lane and hold on the tower at the end."
+    ]
+   }
+  },
+  {
+   "id": "arthurs-seat",
+   "name": "Arthur's Seat",
+   "area": "Holyrood Park",
+   "lat": 55.94417,
+   "lng": -3.16194,
+   "dur": 120,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "08:00",
+    "16:00",
+    "20:00"
+   ],
+   "tip": "Steep and often windy. Skip it in ice, fog or high wind.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Arthur%27s+Seat",
+   "daylight": true,
+   "photoQuery": "intitle:\"Arthur's Seat\"",
+   "shoot": {
+    "photo": [
+     "Put a person on the ridge to show the scale.",
+     "Shoot back towards the castle as well as out to sea."
+    ],
+    "video": [
+     "Shield the microphone from wind, or add sound later.",
+     "Stop walking before you film near edges."
+    ]
+   }
+  },
+  {
+   "id": "vennel",
+   "name": "The Vennel viewpoint",
+   "area": "Grassmarket",
+   "lat": 55.9466,
+   "lng": -3.1974,
+   "dur": 15,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "07:00",
+    "21:30",
+    "23:00"
+   ],
+   "tip": "Steps off the south-west side of Grassmarket with a famous view straight up to the castle.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Vennel+Steps+Edinburgh",
+   "photoQuery": "intitle:\"Vennel\" Edinburgh castle",
+   "listOnly": true,
+   "shoot": {
+    "photo": [
+     "Stand part-way up the steps and let the walls frame the castle.",
+     "Go soon after sunrise for soft light and fewer people. It is also lit up after dark."
+    ],
+    "video": [
+     "Walk up with the camera facing ahead, then turn slowly to reveal the castle."
+    ]
+   },
+   "daylight": true
+  },
+  {
+   "id": "ross-fountain",
+   "name": "Ross Fountain",
+   "area": "West Princes Street Gardens",
+   "lat": 55.95006,
+   "lng": -3.20304,
+   "dur": 15,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "08:00",
+    "16:00",
+    "17:00"
+   ],
+   "tip": "Blue and gold fountain below the castle. The water may be off in winter.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Ross+Fountain+Edinburgh",
+   "photoQuery": "intitle:\"Ross Fountain\"",
+   "listOnly": true,
+   "daylight": true,
+   "check": "These gardens host the ticketed concerts on 30 and 31 December, so this side may still be fenced off afterwards. The Princes Street pavement above also has a view.",
+   "shoot": {
+    "photo": [
+     "Put the fountain low in the frame with the castle rising behind it.",
+     "Morning light suits this side."
+    ],
+    "video": [
+     "Circle a quarter of the way round, keeping the castle behind."
+    ]
+   }
+  },
+  {
+   "id": "gardens",
+   "name": "Princes Street Gardens",
+   "area": "City centre",
+   "lat": 55.9512,
+   "lng": -3.1985,
+   "dur": 15,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "08:00",
+    "16:00",
+    "17:00"
+   ],
+   "tip": "Walk through the gardens below the castle. The Christmas Market is in the east half.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Princes+Street+Gardens",
+   "photoQuery": "intitle:\"Princes Street Gardens\"",
+   "listOnly": true,
+   "daylight": true,
+   "check": "Event fencing can close parts of the west gardens over New Year."
+  },
+  {
+   "id": "scott-monument",
+   "name": "Scott Monument",
+   "area": "Princes Street",
+   "lat": 55.95236,
+   "lng": -3.19325,
+   "dur": 10,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "07:00",
+    "21:30",
+    "23:00"
+   ],
+   "tip": "Free to see from outside. Climbing it costs about £9, by card at the kiosk, daytime only.",
+   "url": "https://cultureedinburgh.com/our-venues/scott-monument",
+   "photoQuery": "intitle:\"Scott Monument\"",
+   "listOnly": true,
+   "priceNote": "outside view",
+   "shoot": {
+    "photo": [
+     "Stand close and shoot straight up for the spire.",
+     "Step back into the gardens side to fit the whole monument against the sky."
+    ],
+    "video": [
+     "Tilt slowly from the statue at the base to the top."
+    ]
+   },
+   "daylight": true
+  },
+  {
+   "id": "new-college",
+   "name": "New College",
+   "area": "The Mound",
+   "lat": 55.94952,
+   "lng": -3.19518,
+   "dur": 10,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "07:00",
+    "21:30",
+    "23:00"
+   ],
+   "tip": "Twin-towered university building at the top of the Mound. See it from the outside and look into the courtyard if the gate is open.",
+   "url": "https://www.google.com/maps/search/?api=1&query=New+College+Mound+Place+Edinburgh",
+   "photoQuery": "intitle:\"New College\" Edinburgh",
+   "listOnly": true,
+   "priceNote": "outside view",
+   "shoot": {
+    "photo": [
+     "Shoot through the entrance arch towards the courtyard.",
+     "The two towers also line up well from the Mound below."
+    ],
+    "video": [
+     "Walk through the arch in one steady clip."
+    ]
+   },
+   "daylight": true
+  },
+  {
+   "id": "cockburn",
+   "name": "Cockburn Street",
+   "area": "Old Town",
+   "lat": 55.9507,
+   "lng": -3.1903,
+   "dur": 15,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "07:00",
+    "21:30",
+    "23:00"
+   ],
+   "tip": "Curving street of independent shops between Waverley and the Royal Mile.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Cockburn+Street+Edinburgh",
+   "photoQuery": "intitle:\"Cockburn Street\" Edinburgh",
+   "listOnly": true,
+   "shoot": {
+    "photo": [
+     "Use the curve to lead the eye uphill to the turrets.",
+     "Look for the turrets and painted shopfronts in side light."
+    ],
+    "video": [
+     "Walk uphill at a steady pace and finish on the Royal Mile."
+    ]
+   },
+   "daylight": true
+  },
+  {
+   "id": "royal-mile-walk",
+   "name": "Royal Mile",
+   "area": "Old Town",
+   "lat": 55.9499,
+   "lng": -3.1912,
+   "dur": 20,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "07:00",
+    "21:30",
+    "23:00"
+   ],
+   "tip": "The old street between the castle and Holyroodhouse.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Royal+Mile+Edinburgh",
+   "photoQuery": "intitle:\"Royal Mile\" Edinburgh",
+   "listOnly": true,
+   "daylight": true
+  },
+  {
+   "id": "st-giles",
+   "name": "St Giles' Cathedral",
+   "area": "Royal Mile",
+   "lat": 55.94944,
+   "lng": -3.19083,
+   "dur": 35,
+   "cost": 12,
+   "priority": 3,
+   "hours": [
+    "10:00",
+    "17:15",
+    "18:00"
+   ],
+   "tip": "Look for the blue painted ceiling and the stained glass. The £12 ticket covers visitors aged 16 and over who live outside Scotland, and includes the Thistle Chapel.",
+   "url": "https://www.stgilescathedral.org.uk/visit-us",
+   "photoQuery": "intitle:\"St Giles\" Cathedral Edinburgh",
+   "listOnly": true,
+   "paid": true,
+   "dates": {
+    "2026-12-31": [
+     "10:00",
+     "16:30",
+     "17:00"
+    ],
+    "2027-01-01": [
+     "10:00",
+     "17:15",
+     "18:00"
+    ],
+    "2027-01-02": [
+     "09:00",
+     "16:15",
+     "17:00"
+    ]
+   },
+   "shoot": {
+    "photo": [
+     "Stand in the central aisle and shoot up at the blue ceiling.",
+     "No flash, and avoid services."
+    ],
+    "video": [
+     "Tilt slowly from the aisle to the ceiling."
+    ]
+   }
+  },
+  {
+   "id": "thistle",
+   "name": "Thistle Chapel",
+   "area": "Inside St Giles' Cathedral",
+   "lat": 55.9494,
+   "lng": -3.1904,
+   "dur": 15,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "10:00",
+    "17:15",
+    "18:00"
+   ],
+   "tip": "Small, richly carved chapel in the south-east corner. Look for the angel playing the bagpipes.",
+   "url": "https://www.stgilescathedral.org.uk/visit-us",
+   "photoQuery": "intitle:\"Thistle Chapel\"",
+   "listOnly": true,
+   "priceNote": "with your St Giles' ticket",
+   "dates": {
+    "2026-12-31": [
+     "10:00",
+     "16:30",
+     "17:00"
+    ],
+    "2027-01-02": [
+     "09:00",
+     "16:15",
+     "17:00"
+    ]
+   },
+   "shoot": {
+    "photo": [
+     "Shoot straight up at the ceiling, then find one carved detail."
+    ],
+    "video": [
+     "Use one slow pan along the stalls."
+    ]
+   }
+  },
+  {
+   "id": "victoria-street",
+   "name": "Victoria Street",
+   "area": "Old Town",
+   "lat": 55.94865,
+   "lng": -3.19376,
+   "dur": 15,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "07:00",
+    "21:30",
+    "23:00"
+   ],
+   "tip": "Colourful curved street, often linked with Diagon Alley.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Victoria+Street+Edinburgh",
+   "photoQuery": "intitle:\"Victoria Street\" Edinburgh",
+   "listOnly": true,
+   "shoot": {
+    "photo": [
+     "Stand near the bottom of the curve to stack the coloured shopfronts.",
+     "Use the upper terrace for a high view of the bend."
+    ],
+    "video": [
+     "Walk down the curve at a steady pace so new shops keep appearing."
+    ]
+   },
+   "daylight": true
+  },
+  {
+   "id": "bobby",
+   "name": "Greyfriars Bobby statue",
+   "area": "Old Town",
+   "lat": 55.94692,
+   "lng": -3.1913,
+   "dur": 5,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "07:00",
+    "21:30",
+    "23:00"
+   ],
+   "tip": "Statue of the loyal Skye terrier. Please do not rub the nose, as it damages the statue.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Greyfriars+Bobby+statue",
+   "photoQuery": "intitle:\"Greyfriars Bobby\" statue",
+   "listOnly": true,
+   "shoot": {
+    "photo": [
+     "Crouch to his eye level and blur the street behind."
+    ],
+    "video": [
+     "Rack focus from the plaque to the statue."
+    ]
+   },
+   "daylight": true
+  },
+  {
+   "id": "circus-lane",
+   "name": "Circus Lane",
+   "area": "Stockbridge",
+   "lat": 55.9581,
+   "lng": -3.205,
+   "dur": 20,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "08:00",
+    "20:00",
+    "21:00"
+   ],
+   "tip": "Pretty mews lane. People live here, so keep noise down.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Circus+Lane+Edinburgh",
+   "photoQuery": "intitle:\"Circus Lane\" Edinburgh",
+   "listOnly": true,
+   "daylight": true,
+   "shoot": {
+    "photo": [
+     "Shoot along the curve with St Stephen's Church tower at the end."
+    ],
+    "video": [
+     "Walk slowly along the lane and hold on the tower."
+    ]
+   }
+  },
+  {
+   "id": "writers",
+   "name": "The Writers' Museum",
+   "area": "Lady Stair's Close, Royal Mile",
+   "lat": 55.9497,
+   "lng": -3.1937,
+   "dur": 30,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "10:00",
+    "16:30",
+    "17:00"
+   ],
+   "tip": "Small museum on Burns, Scott and Stevenson, down Lady Stair's Close.",
+   "url": "https://cultureedinburgh.com/our-venues/writers-museum",
+   "photoQuery": "intitle:\"Writers' Museum\" Edinburgh",
+   "listOnly": true,
+   "dates": {
+    "2027-01-01": null,
+    "2027-01-02": null
+   },
+   "check": "No separate Hogmanay hours were published, so check before you go.",
+   "shoot": {
+    "photo": [
+     "The courtyard and turret outside are the best shot."
+    ],
+    "video": [
+     "Walk through the close into the courtyard."
+    ]
+   }
+  },
+  {
+   "id": "paddington",
+   "name": "Paddington statue",
+   "area": "St Andrew Square Garden",
+   "lat": 55.9543,
+   "lng": -3.1933,
+   "dur": 10,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "08:00",
+    "20:00",
+    "22:00"
+   ],
+   "tip": "Paddington sits on a bench here, not in Princes Street Gardens. Sit beside him for a photo.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Paddington+Bear+statue+St+Andrew+Square+Edinburgh",
+   "photoQuery": "intitle:\"Paddington\" Edinburgh statue",
+   "listOnly": true,
+   "check": "It is a loan, but was still there in December 2026. The garden may shut in the evening.",
+   "shoot": {
+    "photo": [
+     "Shoot from bench height and leave space for one of you to sit."
+    ],
+    "video": [
+     "Film a short clip of sitting down and sharing the sandwich."
+    ]
+   },
+   "daylight": true
+  },
+  {
+   "id": "advocates",
+   "name": "Advocate's Close",
+   "area": "Royal Mile",
+   "lat": 55.95008,
+   "lng": -3.1914,
+   "dur": 10,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "07:00",
+    "21:30",
+    "23:00"
+   ],
+   "tip": "Narrow medieval steps with a framed view of the Scott Monument.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Advocates+Close+Edinburgh",
+   "photoQuery": "intitle:\"Advocate's Close\" Edinburgh",
+   "listOnly": true,
+   "shoot": {
+    "photo": [
+     "From the top, frame the Scott Monument between the dark walls.",
+     "Expose for the bright gap, not the walls."
+    ],
+    "video": [
+     "Walk down a few steps to reveal the view."
+    ]
+   },
+   "daylight": true
+  },
+  {
+   "id": "holyrood",
+   "name": "Palace of Holyroodhouse",
+   "area": "Foot of the Royal Mile",
+   "lat": 55.95269,
+   "lng": -3.17161,
+   "dur": 80,
+   "cost": 23,
+   "priority": 3,
+   "hours": [
+    "09:30",
+    "15:15",
+    "16:30"
+   ],
+   "tip": "The King's official home in Scotland, with Mary, Queen of Scots' rooms and the abbey ruins. Book ahead: the gate price is higher.",
+   "url": "https://www.rct.uk/visit/palace-of-holyroodhouse",
+   "photoQuery": "intitle:\"Holyrood Palace\" OR intitle:\"Holyroodhouse\"",
+   "listOnly": true,
+   "closedDays": [
+    2,
+    3
+   ],
+   "dates": {
+    "2026-12-25": null,
+    "2026-12-26": null,
+    "2027-01-01": [
+     "11:00",
+     "15:15",
+     "16:30"
+    ]
+   },
+   "check": "The 2026 advance price is £22 and rises by up to £1 in 2027, so £23 is used here.",
+   "shoot": {
+    "photo": [
+     "Centre the front gate and fountain.",
+     "The abbey ruins are the best photo inside the grounds."
+    ],
+    "video": [
+     "Photos may not be allowed in the palace rooms, so film the forecourt and abbey."
+    ]
+   }
+  },
+  {
+   "id": "waverley-bridge",
+   "name": "Waverley Bridge",
+   "area": "City centre",
+   "lat": 55.95155,
+   "lng": -3.19163,
+   "dur": 10,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "07:00",
+    "21:30",
+    "23:00"
+   ],
+   "tip": "Classic view of the Old Town skyline, the Balmoral and the station.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Waverley+Bridge+Edinburgh",
+   "photoQuery": "intitle:\"Waverley Bridge\"",
+   "listOnly": true,
+   "shoot": {
+    "photo": [
+     "Shoot towards the Old Town for layers of lit windows."
+    ],
+    "video": [
+     "Try a short time-lapse of traffic and lights."
+    ]
+   }
+  },
+  {
+   "id": "cold-town",
+   "name": "Cold Town House",
+   "area": "Grassmarket",
+   "lat": 55.94737,
+   "lng": -3.19779,
+   "dur": 70,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "12:00",
+    "21:00",
+    "23:30"
+   ],
+   "tip": "Pizza and beer with a rooftop castle view. Book ahead for Hogmanay.",
+   "url": "https://coldtownhouse.co.uk/",
+   "photoQuery": "intitle:\"Grassmarket\" Edinburgh night",
+   "listOnly": true,
+   "pay": "food",
+   "check": "Confirm its hours for 31 December when you book.",
+   "shoot": {
+    "photo": [
+     "Ask for the rooftop, which faces the castle."
+    ],
+    "video": [
+     "Film a slow pan from your table to the castle."
+    ]
+   }
+  },
+  {
+   "id": "museum-context",
+   "name": "Museum Context",
+   "area": "George IV Bridge",
+   "lat": 55.94751,
+   "lng": -3.19176,
+   "dur": 15,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "10:00",
+    "17:00",
+    "18:00"
+   ],
+   "tip": "Harry Potter themed shop. Free to look around.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Museum+Context+Edinburgh",
+   "photoQuery": "intitle:\"George IV Bridge\" Edinburgh",
+   "listOnly": true,
+   "priceNote": "to browse",
+   "check": "New Year hours were not found.",
+   "shoot": {
+    "photo": [
+     "Photograph the shopfront, and ask before shooting inside."
+    ],
+    "video": [
+     "Film a slow walk-in through the door."
+    ]
+   }
+  },
+  {
+   "id": "balmoral",
+   "name": "The Balmoral clock tower",
+   "area": "Princes Street",
+   "lat": 55.953,
+   "lng": -3.1897,
+   "dur": 10,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "07:00",
+    "21:30",
+    "23:00"
+   ],
+   "tip": "The clock runs three minutes fast to help people catch trains, except at Hogmanay.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Balmoral+Hotel+Edinburgh",
+   "photoQuery": "intitle:\"Balmoral Hotel\" Edinburgh",
+   "listOnly": true,
+   "priceNote": "outside view",
+   "shoot": {
+    "photo": [
+     "Shoot from Waverley Bridge or the Scott Monument to fit the whole tower."
+    ],
+    "video": [
+     "Tilt from the street up to the clock face."
+    ]
+   }
+  },
+  {
+   "id": "jk-handprint",
+   "name": "J.K. Rowling's handprints",
+   "area": "City Chambers, Royal Mile",
+   "lat": 55.95,
+   "lng": -3.1904,
+   "dur": 10,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "08:00",
+    "20:00",
+    "22:00"
+   ],
+   "tip": "Golden handprints in the paving of the City Chambers courtyard, opposite St Giles'.",
+   "url": "https://www.google.com/maps/search/?api=1&query=JK+Rowling+handprints+Edinburgh",
+   "photoQuery": "intitle:\"handprints\" Edinburgh",
+   "listOnly": true,
+   "check": "The courtyard gates can close for events.",
+   "shoot": {
+    "photo": [
+     "Shoot straight down with your own hand beside the print."
+    ],
+    "video": [
+     "Start on the courtyard arches and tilt down to the prints."
+    ]
+   },
+   "daylight": true
+  },
+  {
+   "id": "dome",
+   "name": "The Dome",
+   "area": "George Street",
+   "lat": 55.95345,
+   "lng": -3.19553,
+   "dur": 15,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "09:00",
+    "22:00",
+    "23:59"
+   ],
+   "tip": "The front is covered in Christmas lights. Free to see outside; food and drinks cost extra.",
+   "url": "https://www.thedomeedinburgh.com/",
+   "photoQuery": "intitle:\"The Dome\" \"George Street\" Edinburgh",
+   "listOnly": true,
+   "priceNote": "outside view",
+   "shoot": {
+    "photo": [
+     "Stand across the road so the lit columns fill the frame."
+    ],
+    "video": [
+     "Slide sideways past the columns."
+    ]
+   }
+  },
+  {
+   "id": "grassmarket-square",
+   "name": "Grassmarket",
+   "area": "Old Town",
+   "lat": 55.94748,
+   "lng": -3.19623,
+   "dur": 15,
+   "cost": 0,
+   "priority": 3,
+   "hours": [
+    "07:00",
+    "21:30",
+    "23:00"
+   ],
+   "tip": "Old market square lined with pubs, under the castle.",
+   "url": "https://www.google.com/maps/search/?api=1&query=Grassmarket+Edinburgh",
+   "photoQuery": "intitle:\"Grassmarket\" Edinburgh",
+   "listOnly": true,
+   "shoot": {
+    "photo": [
+     "Keep the castle above the pub fronts."
+    ],
+    "video": [
+     "Hold a wide shot and let people pass through."
+    ]
+   },
+   "daylight": true
+  },
+  {
+   "id": "zoo-lanterns",
+   "name": "Edinburgh Zoo Giant Lanterns",
+   "area": "Corstorphine Road, west of Haymarket",
+   "lat": 55.9424,
+   "lng": -3.269,
+   "dur": 90,
+   "cost": 23.5,
+   "priority": 3,
+   "hours": [
+    "16:30",
+    "20:00",
+    "21:00"
+   ],
+   "tip": "Outdoor lantern trail with a space safari theme. Book a timed slot online. Wear warm, grippy shoes, as the zoo is on a hill.",
+   "url": "https://www.edinburghzoo.org.uk/events-experiences/events/edinburgh-zoos-giant-lanterns",
+   "photoQuery": "intitle:\"Giant Lanterns\" Edinburgh Zoo",
+   "listOnly": true,
+   "onlyDates": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31",
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-07",
+    "2027-02-11",
+    "2027-02-12",
+    "2027-02-13",
+    "2027-02-14",
+    "2027-02-15",
+    "2027-02-16",
+    "2027-02-17",
+    "2027-02-18",
+    "2027-02-19",
+    "2027-02-20",
+    "2027-02-21"
+   ],
+   "check": "£23.50 is the standard adult price, and a booking fee is added. Some Sundays and February nights cost £22.",
+   "shoot": {
+    "photo": [
+     "Tap the brightest part of a lantern and lower the brightness so the colours do not wash out.",
+     "Turn the flash off. Stand someone between you and a lantern for a glowing silhouette."
+    ],
+    "video": [
+     "Lock exposure on a lantern before you record.",
+     "Walk slowly through a lantern tunnel in one take, holding the phone with both hands."
+    ]
+   },
+   "buses": "12, 26 and 31"
+  }
+ ],
+ "valid": {
+  "from": "2026-12-27",
+  "to": "2027-03-31"
+ },
+ "lists": [
+  {
+   "id": "hogmanay-sights",
+   "name": "Your places list",
+   "start": "2026-12-30",
+   "end": "2027-01-02",
+   "suggested": [
+    "xmas-market",
+    "first-footin"
+   ],
+   "days": [
+    {
+     "start": "16:00",
+     "stops": [
+      "dome",
+      "xmas-market",
+      "waverley-bridge",
+      "balmoral",
+      {
+       "meal": "Dinner",
+       "dur": 65
+      }
+     ]
+    },
+    {
+     "start": "08:40",
+     "stops": [
+      "vennel",
+      "grassmarket-square",
+      "victoria-street",
+      "bobby",
+      "greyfriars",
+      "new-college",
+      "advocates",
+      "jk-handprint",
+      "royal-mile-walk",
+      "cockburn",
+      {
+       "meal": "Lunch",
+       "dur": 45
+      },
+      "castle",
+      "writers",
+      "nms",
+      "museum-context",
+      "cold-town"
+     ]
+    },
+    {
+     "start": "09:30",
+     "stops": [
+      "dean-village",
+      "circus-lane",
+      "paddington",
+      "scott-monument",
+      "holyrood",
+      {
+       "meal": "Lunch",
+       "dur": 45
+      },
+      "calton-hill",
+      "national",
+      "st-giles",
+      "thistle",
+      "first-footin",
+      {
+       "meal": "Dinner",
+       "dur": 50
+      },
+      "zoo-lanterns"
+     ]
+    },
+    {
+     "start": "08:30",
+     "stops": [
+      "ross-fountain",
+      "gardens",
+      "botanics"
+     ]
+    }
+   ],
+   "dur": {
+    "nms": 60,
+    "dean-village": 30,
+    "greyfriars": 20,
+    "national": 45,
+    "calton-hill": 45,
+    "xmas-market": 45,
+    "botanics": 30,
+    "first-footin": 45,
+    "gardens": 10,
+    "royal-mile-walk": 15,
+    "new-college": 5
+   }
+  }
+ ]
+}
