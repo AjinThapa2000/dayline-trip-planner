@@ -84,3 +84,15 @@ test('couple photo ideas have poses and safe links', () => {
     for (const [name, url] of p.couple.refs) { assert.ok(name, p.id); assert.match(url, /^https:\/\//, p.id); }
   }
 });
+
+test('the places list still shows when the trip dates differ by a day or two', () => {
+  const at = (start, end) => plan(trip({ start, end, view: 'list' }), pack);
+  const names = (d) => d.items.filter((x) => x.type === 'stop').map((x) => x.place.id);
+  const full = at('2026-12-30', '2027-01-02');
+  assert.ok(full.list);
+  for (const [s, e] of [['2026-12-31', '2027-01-02'], ['2026-12-30', '2027-01-01'], ['2026-12-29', '2027-01-03']]) {
+    const r = at(s, e); assert.ok(r.list, s);
+    for (const d of r.days) { const same = full.days.find((x) => x.date === d.date); assert.deepEqual(names(d), same ? names(same) : [], d.date); }
+  }
+  assert.ok(!at('2027-06-01', '2027-06-03').list);
+});

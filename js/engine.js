@@ -112,9 +112,11 @@ const PACE = { relaxed: { stops: 3, start: 600, end: 1290 }, normal: { stops: 4,
 export const costOf = (p, trip) => { const o = (trip.prefs || {})[p.id] || {}; return o.cost ?? p.cost; };
 
 // The hand-ordered list for this trip: the traveller's edited copy, or one supplied with the city for these dates.
+// A ready list is matched by date, so a trip that covers only some of its days (or adds some) still gets it.
 export function listFor(trip, pack) {
-  const ready = (pack.lists || []).find((l) => l.start === trip.start && l.end === trip.end);
-  const days = trip.listDays && trip.listDays.length === dayCount(trip.start, trip.end) ? trip.listDays : ready && ready.days;
+  const n = dayCount(trip.start, trip.end), ready = (pack.lists || []).find((l) => l.start <= trip.end && l.end >= trip.start);
+  const onDate = (date) => { const i = dayCount(ready.start, date) - 1; return ready.days[i] || { start: '09:15', stops: [] }; };
+  const days = trip.listDays && trip.listDays.length === n ? trip.listDays : ready && Array.from({ length: n }, (_, i) => onDate(addDays(trip.start, i)));
   return days ? { days, dur: (ready && ready.dur) || {}, suggested: (ready && ready.suggested) || [] } : null;
 }
 
