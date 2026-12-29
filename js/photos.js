@@ -55,6 +55,17 @@ const KINDS = {
 };
 const kindOf = (p) => (/museum|gallery|castle|illusion/i.test(p.area + ' ' + p.name) ? 'indoor' : /viewpoint|hill|seat|garden|zoo/i.test(p.area + ' ' + p.name) ? 'view' : /worship|cathedral|church|temple|basilica/i.test(p.area + ' ' + p.name) ? 'sacred' : 'street');
 
+const COUPLE = {
+  view: ['Stand close together to one side, with the view filling the rest of the frame.', 'Face each other instead of the camera, then take one from behind as you both look out.'],
+  street: ['Walk hand in hand towards the camera and take a burst.', 'Keep the camera low and well back, so the street leads up to you.'],
+};
+// Poses for two people. Checked places have their own, with links to real shoots there.
+export function coupleFor(place) {
+  if (place.couple) return { poses: place.couple.poses, refs: place.couple.refs || [], general: false };
+  const poses = place.pay === 'food' ? null : COUPLE[kindOf(place)];
+  return poses ? { poses, refs: [], general: true } : null;
+}
+
 export function tipsFor(place, start, sun) {
   const own = place.shoot, base = own || KINDS[kindOf(place)];
   let light;

@@ -77,3 +77,4 @@ tfoot td,tfoot th{font-weight:700;border-top:2px solid var(--ink)}thead th{font-
 @media print{.shots{display:none!important}}
 .tag{display:inline-block;border-radius:5px;padding:1px 8px;font-weight:600;font-size:.82rem;margin-right:4px}.tag.free{background:#d5efdd;color:#0d4a26}.tag.paid{background:#fbdce1;color:#7c1428}.tag.food{background:#e3e7ee;color:#2c3b52}
 .modes{display:grid;grid-template-columns:1fr 1fr;max-width:420px;margin-bottom:10px;border:1px solid var(--line);border-radius:10px;overflow:hidden}.modes button{min-height:44px;border:0;background:var(--card);cursor:pointer}.modes button[aria-pressed=true]{background:var(--gold);color:#14211f;font-weight:700}
+.refs li{padding:4px 0}

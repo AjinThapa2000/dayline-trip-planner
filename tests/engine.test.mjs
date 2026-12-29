@@ -74,3 +74,13 @@ test('a bus beats a tram that leaves a long walk', () => {
 test('outdoor photo places on the list are all visited in daylight', () => {
   for (const d of plan(trip({ view: 'list' }), pack).days) for (const x of d.items) if (x.type === 'stop' && x.place.daylight) assert.ok(x.start >= d.sun.rise - 5 && x.end <= d.sun.set, `${x.title} ${fmt(x.start)}`);
 });
+
+test('couple photo ideas have poses and safe links', () => {
+  const pack = JSON.parse(readFileSync(new URL('../data/edinburgh.json', import.meta.url)));
+  const own = pack.places.filter((p) => p.couple);
+  assert.ok(own.length >= 8);
+  for (const p of own) {
+    assert.ok(p.couple.poses.length >= 2, p.id);
+    for (const [name, url] of p.couple.refs) { assert.ok(name, p.id); assert.match(url, /^https:\/\//, p.id); }
+  }
+});

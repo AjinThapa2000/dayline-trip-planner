@@ -1,5 +1,5 @@
 import { plan, listFor, fmt, addDays, dayCount, costOf, metres } from './engine.js';
-import { photosFor, tipsFor } from './photos.js';
+import { photosFor, tipsFor, coupleFor } from './photos.js';
 import { listPacks, loadPack, findCity, findAddress, buildPack, weather } from './cities.js';
 
 const $ = (s, el = document) => el.querySelector(s), view = $('#view');
@@ -100,9 +100,10 @@ function moveStop(id, how) {
   save(); const y = scrollY; renderPlan(); scrollTo(0, y); toast(how === 'Remove' ? 'Removed. Add it back on the Places tab.' : 'Moved.');
 }
 function shootHtml(x) {
-  const p = x.place || x.event, t = tipsFor(p, x.start, result.days[day].sun), li = (a) => `<ul>${a.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
+  const p = x.place || x.event, c = x.place && (p.couple || pack.auto) ? coupleFor(p) : null, t = tipsFor(p, x.start, result.days[day].sun), li = (a) => `<ul>${a.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
   return `<div class="shots" data-shots="${esc(p.id)}" aria-label="Example photos of ${esc(p.name)}"></div>
-    <details class="shoot"><summary>Photo and video tips</summary><p>${esc(t.light)}</p><h4>Photo</h4>${li(t.photo)}<h4>Video</h4>${li(t.video)}${t.general ? '<p class="soft">General tips for this type of place.</p>' : ''}</details>`;
+    <details class="shoot"><summary>Photo and video tips</summary><p>${esc(t.light)}</p><h4>Photo</h4>${li(t.photo)}<h4>Video</h4>${li(t.video)}${t.general ? '<p class="soft">General tips for this type of place.</p>' : ''}</details>${c ? `
+    <details class="shoot"><summary>Couple photo ideas</summary>${li(c.poses)}${c.refs.length ? `<h4>See real couple shoots</h4><ul class="refs">${c.refs.map(([n, u]) => `<li>${link(u, esc(n))}</li>`).join('')}</ul>` : ''}${c.general ? '<p class="soft">General ideas for this type of place.</p>' : ''}</details>` : ''}`;
 }
 let watcher = null;
 function watchShots() {

@@ -419,6 +419,23 @@
      "Start on the water, then tilt up to the buildings.",
      "Keep voices down and do not film into homes."
     ]
+   },
+   "couple": {
+    "poses": [
+     "Walk hand in hand along the riverside path towards the camera, with the red stone buildings behind.",
+     "Keep the camera back so the houses fill the top half and you two stay small.",
+     "Try one from behind, walking away along the path."
+    ],
+    "refs": [
+     [
+      "Couples across Edinburgh, by Yeloneq Photography",
+      "https://yeloneqphotography.squarespace.com/engagement-photography"
+     ],
+     [
+      "Dean Village and Water of Leith walk (summer), by Kim for Flytographer",
+      "https://www.flytographer.com/destinations/edinburgh/routes/circus-lane-and-st-stephen-street/galleries/95038/"
+     ]
+    ]
    }
   },
   {
@@ -447,6 +464,23 @@
     "video": [
      "Set up a sunset time-lapse with the phone weighted down against wind.",
      "Walk around the monument while keeping it centred."
+    ]
+   },
+   "couple": {
+    "poses": [
+     "Hug beside the Dugald Stewart Monument, the round one with columns, with the city behind you.",
+     "At sunset, stand between the camera and the sun and lower the exposure for a silhouette.",
+     "Turn the other way for a second shot with Arthur's Seat behind you."
+    ],
+    "refs": [
+     [
+      "Winter shoot at the Vennel, Calton Hill and the Scott Monument, by Lou Rob",
+      "https://copper-bagpipe-j4wy.squarespace.com/blog/a-winter-edinburgh-proposal-at-the-vennel"
+     ],
+     [
+      "Couples across Edinburgh, by Yeloneq Photography",
+      "https://yeloneqphotography.squarespace.com/engagement-photography"
+     ]
     ]
    }
   },
@@ -524,6 +558,19 @@
     "video": [
      "Film the big wheel or carousel from a fixed spot and speed it up later.",
      "Get close-ups of steam, hands and food."
+    ]
+   },
+   "couple": {
+    "poses": [
+     "Stand close to a lit stall so its light falls on your faces, and turn the flash off.",
+     "Share a hot drink and look at each other. Blurred lights behind you do the rest.",
+     "Include a ride or the Scott Monument spire above you for a sense of place."
+    ],
+    "refs": [
+     [
+      "Winter shoot at the Vennel, Calton Hill and the Scott Monument, by Lou Rob",
+      "https://copper-bagpipe-j4wy.squarespace.com/blog/a-winter-edinburgh-proposal-at-the-vennel"
+     ]
     ]
    }
   },
@@ -785,6 +832,27 @@
      "Shield the microphone from wind, or add sound later.",
      "Stop walking before you film near edges."
     ]
+   },
+   "couple": {
+    "poses": [
+     "You don't need the summit: St Anthony's Chapel ruins and St Margaret's Loch are lower down.",
+     "Walk hand in hand past the ruins, with the camera well back.",
+     "Spin or dance on the spot and take a burst. Wind in your hair helps here."
+    ],
+    "refs": [
+     [
+      "Arthur's Seat and St Anthony's Chapel, by Flytographer",
+      "https://www.flytographer.com/destinations/edinburgh/routes/arthur-s-seat/galleries/108159/"
+     ],
+     [
+      "Couples across Edinburgh, by Yeloneq Photography",
+      "https://yeloneqphotography.squarespace.com/engagement-photography"
+     ],
+     [
+      "Couples at night, in rain and on the hill, by Jonathon Fowler",
+      "https://jonathonfowler.co.uk/engagement-photos-top-tips/"
+     ]
+    ]
    }
   },
   {
@@ -814,7 +882,24 @@
      "Walk up with the camera facing ahead, then turn slowly to reveal the castle."
     ]
    },
-   "daylight": true
+   "daylight": true,
+   "couple": {
+    "poses": [
+     "Stand on the steps with the lamp post on one side and the castle above you both.",
+     "Laugh or talk instead of looking at the camera. Shoot from the waist up, then again full length.",
+     "Hold hands and take one close-up of just your hands and coat sleeves."
+    ],
+    "refs": [
+     [
+      "Winter shoot at the Vennel, Calton Hill and the Scott Monument, by Lou Rob",
+      "https://copper-bagpipe-j4wy.squarespace.com/blog/a-winter-edinburgh-proposal-at-the-vennel"
+     ],
+     [
+      "Couples across Edinburgh, by Yeloneq Photography",
+      "https://yeloneqphotography.squarespace.com/engagement-photography"
+     ]
+    ]
+   }
   },
   {
    "id": "ross-fountain",
@@ -844,6 +929,18 @@
     "video": [
      "Circle a quarter of the way round, keeping the castle behind."
     ]
+   },
+   "couple": {
+    "poses": [
+     "Stand in front of the fountain and line up its top with the castle behind.",
+     "Use a tall frame, with you two in the bottom third."
+    ],
+    "refs": [
+     [
+      "Couples across Edinburgh, by Yeloneq Photography",
+      "https://yeloneqphotography.squarespace.com/engagement-photography"
+     ]
+    ]
    }
   },
   {
@@ -865,7 +962,20 @@
    "photoQuery": "intitle:\"Princes Street Gardens\"",
    "listOnly": true,
    "daylight": true,
-   "check": "Event fencing can close parts of the west gardens over New Year."
+   "check": "Event fencing can close parts of the west gardens over New Year.",
+   "couple": {
+    "poses": [
+     "By day, sit together on a bench or wall with the castle above you.",
+     "Come back after dark: stand very still on the Princes Street pavement with the lit castle behind, and use a slow shutter as a bus passes. Stay on the pavement.",
+     "If it rains, share an umbrella and put a light behind you so the drops glow."
+    ],
+    "refs": [
+     [
+      "Couples at night, in rain and on the hill, by Jonathon Fowler",
+      "https://jonathonfowler.co.uk/engagement-photos-top-tips/"
+     ]
+    ]
+   }
   },
   {
    "id": "scott-monument",
@@ -895,7 +1005,19 @@
      "Tilt slowly from the statue at the base to the top."
     ]
    },
-   "daylight": true
+   "daylight": true,
+   "couple": {
+    "poses": [
+     "Stand close together and shoot from low down, so the monument rises behind you.",
+     "If the Christmas rides are still up, put the lit ride beside the spire."
+    ],
+    "refs": [
+     [
+      "Winter shoot at the Vennel, Calton Hill and the Scott Monument, by Lou Rob",
+      "https://copper-bagpipe-j4wy.squarespace.com/blog/a-winter-edinburgh-proposal-at-the-vennel"
+     ]
+    ]
+   }
   },
   {
    "id": "new-college",
@@ -1089,7 +1211,14 @@
      "Walk down the curve at a steady pace so new shops keep appearing."
     ]
    },
-   "daylight": true
+   "daylight": true,
+   "couple": {
+    "poses": [
+     "Walk down the curve holding hands, with the coloured shopfronts behind you.",
+     "Take one from above too: the terrace over the shops looks down on the street."
+    ],
+    "refs": []
+   }
   },
   {
    "id": "bobby",
@@ -1144,6 +1273,19 @@
     ],
     "video": [
      "Walk slowly along the lane and hold on the tower."
+    ]
+   },
+   "couple": {
+    "poses": [
+     "Stand in the middle of the lane, with the church tower between you in the background.",
+     "Hold the camera low so the cobbles lead up to you.",
+     "This is a street where people live, so keep it quick and quiet and leave doorways clear."
+    ],
+    "refs": [
+     [
+      "Couples across Edinburgh, by Yeloneq Photography",
+      "https://yeloneqphotography.squarespace.com/engagement-photography"
+     ]
     ]
    }
   },
@@ -1543,7 +1685,19 @@
      "Walk slowly through a lantern tunnel in one take, holding the phone with both hands."
     ]
    },
-   "buses": "12, 26 and 31"
+   "buses": "12, 26 and 31",
+   "couple": {
+    "poses": [
+     "Stand in front of a large lantern for a silhouette, or beside it so it lights your faces.",
+     "Hold still for a second or two. Night mode blurs movement."
+    ],
+    "refs": [
+     [
+      "Couples at night, in rain and on the hill, by Jonathon Fowler",
+      "https://jonathonfowler.co.uk/engagement-photos-top-tips/"
+     ]
+    ]
+   }
   }
  ],
  "valid": {

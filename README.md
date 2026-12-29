@@ -8,6 +8,7 @@ Plan a city trip day by day: what to see, how to get there, and what it costs.
 - Shows where to board, which direction to travel and where to get off (Edinburgh trams), or the nearest stations and a live Google Maps route (everywhere else).
 - Adds up travel, hotel, tickets, fares and food, in total and per person.
 - Suggests photo and video ideas for each stop, with example photos from Wikimedia Commons and advice for the light at that time.
+- Gives couple photo ideas for outdoor places. In Edinburgh, most link to real couple shoots on the photographers' own sites.
 - Shows the forecast when your trip is within about two weeks.
 - Works on phones and desktops. No account, no API keys, no build step.
 
