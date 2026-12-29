@@ -102,9 +102,20 @@ function moveStop(id, how) {
 function shootHtml(x) {
   const p = x.place || x.event, c = x.place && (p.couple || pack.auto) ? coupleFor(p) : null, t = tipsFor(p, x.start, result.days[day].sun), li = (a) => `<ul>${a.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
   return `<div class="shots" data-shots="${esc(p.id)}" aria-label="Example photos of ${esc(p.name)}"></div>
-    <details class="shoot"><summary>Photo and video tips</summary><p>${esc(t.light)}</p><h4>Photo</h4>${li(t.photo)}<h4>Video</h4>${li(t.video)}${t.general ? '<p class="soft">General tips for this type of place.</p>' : ''}</details>${c ? `
-    <details class="shoot"><summary>Couple photo ideas</summary>${li(c.poses)}${c.refs.length ? `<h4>See real couple shoots</h4><ul class="refs">${c.refs.map(([n, u]) => `<li>${link(u, esc(n))}</li>`).join('')}</ul>` : ''}${c.general ? '<p class="soft">General ideas for this type of place.</p>' : ''}</details>` : ''}`;
+    ${c ? `<h3>Couple photo ideas</h3>${li(c.poses)}${c.refs.length ? `<h4>See real couple shoots</h4><ul class="refs">${c.refs.map(([n, u]) => `<li>${link(u, esc(n))}</li>`).join('')}</ul>` : ''}${c.general ? '<p class="soft small">General ideas for this type of place.</p>' : ''}` : ''}
+    <h3>Light</h3><p>${esc(t.light)}</p><h3>Photo tips</h3>${li(t.photo)}<h3>Video tips</h3>${li(t.video)}${t.general ? '<p class="soft small">General tips for this type of place.</p>' : ''}
+    <button class="btn" data-toplan="${esc(p.id)}">Back to the plan</button>`;
 }
+const dayButtons = () => `<div class="days" role="group" aria-label="Choose a day">${result.days.map((x, i) => `<button data-day="${i}" aria-pressed="${i === day}"><b>${dateText(x.date, { weekday: 'short' })}</b>${dateText(x.date, { day: 'numeric', month: 'short' })}</button>`).join('')}</div>`;
+const shootable = (x) => x.type === 'stop' || x.type === 'event';
+// Photo ideas have their own section, so the plan stays short. Each place opens on its own.
+function renderPhotos() {
+  const list = result.days[day].items.filter(shootable);
+  view.innerHTML = `<div class="narrow"><h1>Photo ideas</h1><p class="soft" style="margin-bottom:16px">Choose a day, then tap a place to see example photos, poses and tips.</p>${dayButtons()}
+  ${list.map((x) => { const p = x.place || x.event; return `<details class="spot" id="photo-${esc(p.id)}"><summary><span class="num">${fmt(x.start)}</span><span><b>${esc(x.title)}</b><br><span class="soft small">${lightAt(x)}${p.couple ? ' · Couple poses' : ''}</span></span></summary><div class="shoot">${shootHtml(x)}</div></details>`; }).join('') || '<p>No photo stops on this day.</p>'}</div>`;
+  watchShots();
+}
+function jumpTo(el) { if (!el) return; el.scrollIntoView(); scrollBy(0, -$('.top').offsetHeight - 12); ($('summary', el) || $('button', el))?.focus({ preventScroll: true }); }
 let watcher = null;
 function watchShots() {
   watcher?.disconnect();
@@ -132,7 +143,7 @@ function itemHtml(x) {
   }
   if (x.type === 'event') more = `<p class="soft small">${badge({}, x.cost)} Until ${fmt(x.end)} · ${esc(x.event.area)}</p><p class="small">${esc(x.event.tip)}</p><div class="links">${link(x.event.url, 'Event information')}</div>`;
   if (x.type === 'meal' || x.type === 'free') more = `<p class="soft small">${span(x.end - x.start)}</p>`;
-  return `<h3>${esc(x.title)}</h3>${more}${food}${x.type === 'stop' || x.type === 'event' ? shootHtml(x) : ''}`;
+  return `<h3>${esc(x.title)}</h3>${more}${food}${shootable(x) ? `<button class="btn photo" data-photos="${esc((x.place || x.event).id)}" aria-label="Photo ideas for ${esc(x.title)}">Photo ideas</button>` : ''}`;
 }
 function listNote() {
   const s = result.days.flatMap((x) => x.items).filter((x) => x.type === 'stop'), food = s.filter((x) => x.place.pay === 'food').length, paid = s.filter((x) => x.cost > 0 || x.cost == null).length;
@@ -145,16 +156,16 @@ function renderPlan() {
     <p class="sum"><b class="num">${money(c.total, 0)}</b><br><span class="soft small">whole trip, ${money(c.each, 0)} each</span></p></div>
   ${listFor(trip, pack) ? `<div class="modes" role="group" aria-label="Choose an itinerary"><button data-view="list" aria-pressed="${result.list}">Your places list</button><button data-view="auto" aria-pressed="${!result.list}">Automatic plan</button></div>` : ''}
   ${result.list ? listNote() : ''}
-  <div class="days" role="group" aria-label="Choose a day">${result.days.map((x, i) => `<button data-day="${i}" aria-pressed="${i === day}"><b>${dateText(x.date, { weekday: 'short' })}</b>${dateText(x.date, { day: 'numeric', month: 'short' })}</button>`).join('')}</div>
+  ${dayButtons()}
   <div class="split"><div class="mapbox"><div id="map" role="region" aria-label="Map of the day"></div></div>
   <section><h2>${dateText(d.date, { weekday: 'long', day: 'numeric', month: 'long' })}</h2>
     <div class="facts"><span id="sky">${skyText()}</span><span>Light from ${fmt(d.sun.rise)} to ${fmt(d.sun.set)}</span><span>${d.walkKm.toFixed(1)} km on foot</span><span>Fares ${money(d.faresEach)} each${d.capUsed ? ' (daily cap reached)' : ''}</span></div>
     ${d.outside ? '<p class="alert">The saved opening hours and fares do not cover this date, so check each place before you go.</p>' : ''}
     ${d.over > 0 ? `<p class="alert">This day runs about ${span(d.over)} too long. Shorten or remove a stop.</p>` : ''}
     ${d.alerts.map((a) => `<p class="alert">${esc(a.text)} ${link(a.url, 'Source')}</p>`).join('')}
-    <ol class="line">${d.items.map((x) => `<li class="${x.type} ${x.mode || ''} ${isToday && x.end <= now ? 'past' : ''} ${isToday && x.start <= now && x.end > now ? 'now' : ''}"><span class="time">${fmt(x.start)}</span><span class="rail">${x.type === 'leg' ? '' : '<i class="dot"></i>'}</span><div class="body">${itemHtml(x)}</div></li>`).join('')}</ol>
+    <ol class="line">${d.items.map((x) => `<li ${shootable(x) ? `id="stop-${esc((x.place || x.event).id)}"` : ''} class="${x.type} ${x.mode || ''} ${isToday && x.end <= now ? 'past' : ''} ${isToday && x.start <= now && x.end > now ? 'now' : ''}"><span class="time">${fmt(x.start)}</span><span class="rail">${x.type === 'leg' ? '' : '<i class="dot"></i>'}</span><div class="body">${itemHtml(x)}</div></li>`).join('')}</ol>
     <p class="small soft">Walking and riding times are estimates. ${pack.checked ? `Opening hours and fares were last checked on ${dateText(pack.checked, { day: 'numeric', month: 'long', year: 'numeric' })}.` : ''}</p></section></div>`;
-  drawMap(d); watchShots();
+  drawMap(d);
 }
 function drawMap(d) {
   if (map) { map.remove(); map = null; }
@@ -248,7 +259,7 @@ function render() {
   document.querySelectorAll('#tabs button').forEach((b) => (b.dataset.tab === tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')));
   if (!trip && !draft) return renderCity(true);
   if (tab === 'trip' || !trip) { if (!draft) draft = { trip: structuredClone(trip), pack }; return renderSetup(); }
-  ({ plan: renderPlan, places: renderPlaces, costs: renderCosts })[tab]();
+  ({ plan: renderPlan, photos: renderPhotos, places: renderPlaces, costs: renderCosts })[tab]();
 }
 const startDraft = (p) => { draft = { pack: p, trip: blank(p) }; tab = 'trip'; render(); scrollTo(0, 0); };
 let found = {};
@@ -265,7 +276,9 @@ async function search(kind, q, box, btn) {
 document.addEventListener('click', async (e) => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
   if (d.tab) { tab = d.tab; draft = null; render(); scrollTo(0, 0); }
-  else if (d.day) { day = Number(d.day); renderPlan(); }
+  else if (d.day) { day = Number(d.day); render(); }
+  else if (d.photos) { tab = 'photos'; render(); const el = document.getElementById('photo-' + d.photos); if (el) el.open = true; jumpTo(el); }
+  else if (d.toplan) { tab = 'plan'; render(); jumpTo(document.getElementById('stop-' + d.toplan)); }
   else if (d.view) { trip.view = d.view; save(); renderPlan(); }
   else if (d.move) moveStop(d.id, d.move);
   else if (d.skip) { (trip.prefs ??= {})[d.skip] = { skip: true }; save(); renderPlan(); toast('Swapped. You can bring it back on the Places tab.'); }
